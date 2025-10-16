@@ -5,6 +5,11 @@
  */
 function createReversedString(str) {
   // your code here!
+  let newString = "";
+  for (let i = str.length - 1; i >= 0; i--) {
+    newString = newString + str[i];
+  }
+  return newString;
 }
 
 /**
@@ -21,4 +26,5 @@ function test(str) {
 }
 
 test("racecar");
+test("hello");
 // you may want to add more test cases
